@@ -1,6 +1,6 @@
 # Danyl Semmache
 
-I'm a Scrum Master working on enterprise identity governance and directory integrations. I'm also interested in practical test tooling and reproducible examples.
+I build small tools for things I'd rather only do once.
 
 ## Projects
 
