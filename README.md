@@ -6,6 +6,8 @@ I build small tools for things I'd rather only do once.
 
 | Project | What I worked on | Link |
 | --- | --- | --- |
+| **Anthropic TypeScript SDK** | Proposed documentation and regression tests for retries with streaming request bodies. | [Pull request #1307](https://github.com/anthropics/anthropic-sdk-typescript/pull/1307) |
+| **AWS CDK** | Proposed guidance on avoiding `AccessDenied` while IAM permissions propagate during stack updates. | [Pull request #39943](https://github.com/aws/aws-cdk/pull/39943) |
 | **Google Cloud IAM for Terraform** | Proposed a fix for the folder IAM example and clarified which folder identifiers the module accepts. | [Pull request #270](https://github.com/terraform-google-modules/terraform-google-iam/pull/270) |
 | **Withings BP CSV** | Built an offline tool that turns saved blood pressure API responses into CSV. | [Release v0.1.0](https://github.com/danylsemmache/withings-bp-csv/releases/tag/v0.1.0) |
 | **Withings Export CLI** | Traced missing validation for `--types` and proposed a patch. | [Patch proposal · issue #24](https://github.com/quantcli/withings-export-cli/issues/24#issuecomment-7289950350) |
